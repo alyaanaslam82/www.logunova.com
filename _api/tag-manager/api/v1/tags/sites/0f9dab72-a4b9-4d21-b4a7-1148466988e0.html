@@ -1,0 +1,69 @@
+{"tags":[{"id":"1d6710d3-e6df-40b1-b34b-cb6be2809bc8","name":"appMarketEmbed","content":"
+<!-- VISA Session Recording Code -->
+<script>
+    (function(_window, _document, _script_url, _extAndQuery) {
+            if (!_window._ssrSettings) {
+                _window._ssrSettings = {};
+            }
+            _window._ssrSettings[\"4ae2d426-d9ec-464a-8750-777659f099b0\"] = { version: \"0.1\", websiteId: \"4ae2d426-d9ec-464a-8750-777659f099b0\" };let bodyEl = _document.getElementsByTagName(\"body\")[0];let jsScript = _document.createElement(\"script\");jsScript.defer = true;jsScript.src = _script_url + _extAndQuery + _window._ssrSettings[\"4ae2d426-d9ec-464a-8750-777659f099b0\"].version;bodyEl.appendChild(jsScript);})(window, document, \"//worker-visa.session-replays.io/ssr-worker.min\", \".js?websiteId=4ae2d426-d9ec-464a-8750-777659f099b0&v=\");
+</script>
+<!-- VISA Session Recording Code -->","config":{"websiteId":"4ae2d426-d9ec-464a-8750-777659f099b0","workerUrl":"worker-visa.session-replays.io"},"position":"head","loadOnce":true,"category":"functional","domain":"logunova.com","pages":[],"appInfo":{"id":"13ee53b4-2343-b641-c84d-056d2e6ed2e6","version":"^3.0.0","componentId":""}},{"id":"a5ccbc05-aa0d-4adf-92a1-9f3e97f5113f","name":"appMarketEmbed","content":"
+<script
+    async src=\ "https://static.klaviyo.com/onsite/js/TE9mMW/klaviyo.js?company_id=TE9mMW\"></script>","config":{"company_id":"TE9mMW"},"position":"head","loadOnce":true,"category":"functional","domain":"logunova.com","pages":[],"appInfo":{"id":"b4f8769a-a44e-4da3-931f-403feb5611c6","version":"^3.0.0","componentId":""}},{"id":"a3d39563-db0f-4e03-b029-89500f573761","name":"google-tag-manager.widget.title","content":"\n
+    <script>
+        \
+        n! function(w, a) {\
+                n w.dataLayer = w.dataLayer || [];\
+                n\ n w.dataLayer.push({
+                    'user_id': 'b37b2bc5-6e94-4177-9c91-03b99248150c'
+                });\
+                n\ n
+                if (w.consentPolicyManager && w.consentPolicyManager.initRan) {\
+                    n
+                    const {
+                        policy,
+                        defaultPolicy
+                    } = w.consentPolicyManager.getCurrentConsentPolicy();\
+                    n setConsent('default', evaluateConsentPolicy(policy, defaultPolicy));\
+                    n
+                } else {\
+                    n setConsent('default', {
+                        advertising: false,
+                        analytics: false,
+                        functional: false,
+                        waitForUpdate: 500
+                    });\
+                    n
+                }\
+                n\ n w.document.addEventListener(\"consentPolicyInitialized\", ({ detail }) => {\n                setConsent('update', evaluateConsentPolicy(detail.policy, detail.defaultPolicy));\n            });\n\n            w.document.addEventListener(\"consentPolicyChanged\", ({ detail }) => {\n                setConsent('update', detail.policy);\n            });\n\n            function evaluateConsentPolicy(policy, defaultPolicy) {\n                const { gdprEnforcedGeo } = w.wixTagManager.getConfig();\n                return defaultPolicy && gdprEnforcedGeo\n                    ? { ...policy, advertising: false, analytics: false }\n                    : policy\n            }\n\n            function setConsent(action, { advertising, analytics, functional, waitForUpdate }) {\n                (function() {\n                    w.dataLayer.push(arguments);\n                })('consent', action, {\n                    'ad_storage': advertising ? 'granted' : 'denied',\n                    'ad_user_data': advertising ? 'granted' : 'denied',\n                    'ad_personalization': advertising ? 'granted' : 'denied',\n                    'analytics_storage': analytics ? 'granted' : 'denied',\n                    'functionality_storage': functional ? 'granted' : 'denied',\n                    'personalization_storage': 'granted',\n                    'security_storage': 'granted',\n                    ...waitForUpdate ? { 'wait_for_update': waitForUpdate } : {}\n                });\n            }\n\n            w.dataLayer.push({'developer_id.dYzMzMD': true});\n\n            (function(w,d,s,l,i) {\n                w[l]=w[l]||[];\n                w[l].push({'site_id': w.wixEmbedsAPI?.getMetaSiteId()});\n                w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});\n                var f=d.getElementsByTagName(s)[0], j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';\n                j.async=true;\n                j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;\n                f.parentNode.insertBefore(j,f);\n            })(w,document,'script','dataLayer','GTM-K8BLQ6V8');\n        }(window)\n
+    </script>\n","config":{"type":"googleTagManager","trackingId":"GTM-K8BLQ6V8","domain":"logunova.com","category":{},"shouldSendConsentSignals":true,"siteMemberOrVisitorId":"b37b2bc5-6e94-4177-9c91-03b99248150c"},"position":"HEAD","loadOnce":true,"category":"analytics","domain":"logunova.com","pages":[]},{"id":"c9ad922e-58ef-4172-b76f-b76242878f85","name":"gtag.widget.title","content":"
+    <script
+        async src=\ "https://www.googletagmanager.com/gtag/js?id=AW-16769439759\"></script>\n
+        <script>
+            \
+            n
+            function gtag() {
+                dataLayer.push(arguments);
+            }\
+            n! function(w, a) {\
+                    n\ n w.dataLayer = w.dataLayer || [];\
+                    n\ n
+                    if (w.consentPolicyManager && w.consentPolicyManager.initRan) {\
+                        n
+                        const {
+                            policy,
+                            defaultPolicy
+                        } = w.consentPolicyManager.getCurrentConsentPolicy();\
+                        n setConsent('default', evaluateConsentPolicy(policy, defaultPolicy));\
+                        n
+                    } else {\
+                        n setConsent('default', {
+                            advertising: false,
+                            analytics: false,
+                            functional: false,
+                            waitForUpdate: 500
+                        });\
+                        n
+                    }\
+                    n\ n w.document.addEventListener(\"consentPolicyInitialized\", ({ detail }) => {\n                setConsent('update', evaluateConsentPolicy(detail.policy, detail.defaultPolicy));\n            });\n\n            w.document.addEventListener(\"consentPolicyChanged\", ({ detail }) => {\n                setConsent('update', detail.policy);\n            });\n\n            function evaluateConsentPolicy(policy, defaultPolicy) {\n              const { gdprEnforcedGeo } = w.wixTagManager.getConfig();\n                return defaultPolicy && gdprEnforcedGeo\n                    ? { ...policy, advertising: false, analytics: false }\n                    : policy\n            }\n\n            function setConsent(action, { advertising, analytics, functional, waitForUpdate }) {\n                gtag('consent', action, {\n                    'ad_storage': advertising ? 'granted' : 'denied',\n                    'ad_user_data': advertising ? 'granted' : 'denied',\n                    'ad_personalization': advertising ? 'granted' : 'denied',\n                    'analytics_storage': analytics ? 'granted' : 'denied',\n                    'functionality_storage': functional ? 'granted' : 'denied',\n                    'personalization_storage': 'granted',\n                    'security_storage': 'granted',\n                    ...waitForUpdate ? { 'wait_for_update': waitForUpdate } : {}\n                });\n            }\n\n        const hasInit = w.dataLayer.some(item => item[0] === 'js');\n        if (!hasInit) {\n            gtag('js', new Date());\n        }\n        gtag('set', 'developer_id.dODgyNj', true);\n\n            gtag('set', {'user_id': 'b37b2bc5-6e94-4177-9c91-03b99248150c'});\n\n        gtag('config', 'AW-16769439759');\n        w[a] = (w[a] && w[a].filter(c => c.name !== 'globalGtag')) || [];\n        w[a].push({\n            name: 'globalGtag',\n            report: gtag,\n            config: {\n                trackingId: 'AW-16769439759'\n            }\n        });\n    }(window,\"promoteAnalyticsChannels\")\n
+        </script>\n","config":{"type":"gtag","trackingId":"16769439759","domain":"logunova.com","category":{},"shouldSendConsentSignals":true,"siteMemberOrVisitorId":"b37b2bc5-6e94-4177-9c91-03b99248150c"},"position":"HEAD","loadOnce":true,"category":"advertising","domain":"logunova.com","pages":[]}],"errors":[],"config":{"consentPolicy":null,"geo":"PK","experiments":{"specs.tagManagerConfigOverrides":"true","specs.tagManagerRenderTagByPageID":"true","specs.tagManager.ReadLoadOnceFromTag":"true","specs.ignoreDisabledAppMarketTemplates":"false","specs.tagManagerEmbedScriptsFreeSites":"true","specs.cookieConsent.gtmDeferredDataLayerPush":"false","specs.tagManagerShouldUseDevCenterRuntimeReader":"true","specs.tagManagerRenderGoogleConsentModeTags":"true","specs.cookieConsent.OverrideUoUConsentVersion":"false","specs.tagManagerNewSiteEmbedsService":"true","specs.cookieConsent.CcpHostsIntegration":"true","specs.cookieConsent.CcpML_MigrationUoU":"true","specs.returnNonEssentialCustomEmbeds":"true"},"gdprEnforcedGeo":false}}
